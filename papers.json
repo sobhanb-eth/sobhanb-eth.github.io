@@ -1,0 +1,21 @@
+{
+  "contact_email": "I26.Bahrami.Sobhan@etud.ufar.am",
+  "papers": {
+    "moedcoder": {
+      "title": "Routing Collapse and Recovery in Masked-Diffusion MoE Code Models",
+      "status": "Working Manuscript (Protected Link)",
+      "talk_url": "https://pycon.am/speakers/ryan_sobhan.html",
+      "manuscript_url": ""
+    },
+    "tir1": {
+      "title": "Diagnosing a Pitch-Locked Tail Artifact in a Small-Data Armenian TTS Fine-Tune",
+      "status": "Pre-Registered Engineering Case Study (Protected Link)",
+      "manuscript_url": ""
+    },
+    "chordal_mst": {
+      "title": "Metric Graph Optimization in Language Models",
+      "status": "UFAR M1 Research Study (Protected Link)",
+      "manuscript_url": ""
+    }
+  }
+}
